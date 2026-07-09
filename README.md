@@ -27,13 +27,10 @@ Historical supermarket product pricing dataset.
 - Performance comparison
 
 ## Presentation
-🔗 Canva:
-(PASTE LINK HERE)
-
 ## Dashboard
 🔗 Power BI:
-(PASTE POWER BI LINK HERE)
+[(PASTE POWER BI LINK HERE)](https://app.powerbi.com/view?r=eyJrIjoiY2ZiMWZjZDgtZTFlOC00ODYyLWEyZDAtNzM3YzE0MjdjYTQyIiwidCI6ImRmODY3OWNkLWE4MGUtNDVkOC05OWFjLWM4M2VkN2ZmOTVhMCJ9&pageName=ReportSection) 
 
 ## Notebook
 🔗 Google Colab / Drive:
-(PASTE NOTEBOOK LINK HERE)
+[[(PASTE NOTEBOOK LINK HERE)](https://drive.google.com/drive/folders/1dtNLx4ZRRdZIVtchT9OuoRcE3m36vUcZ?usp=sharing)](https://drive.google.com/drive/folders/1dtNLx4ZRRdZIVtchT9OuoRcE3m36vUcZ?usp=sharing)
