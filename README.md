@@ -28,9 +28,9 @@ Historical supermarket product pricing dataset.
 
 ## Presentation
 ## Dashboard
-🔗 Power BI:
-[(PASTE POWER BI LINK HERE)](https://app.powerbi.com/view?r=eyJrIjoiY2ZiMWZjZDgtZTFlOC00ODYyLWEyZDAtNzM3YzE0MjdjYTQyIiwidCI6ImRmODY3OWNkLWE4MGUtNDVkOC05OWFjLWM4M2VkN2ZmOTVhMCJ9&pageName=ReportSection) 
+
+🔗 [Power BI Dashboard](https://app.powerbi.com/view?r=eyJrIjoiY2ZiMWZjZDgtZTFlOC00ODYyLWEyZDAtNzM3YzE0MjdjYTQyIiwidCI6ImRmODY3OWNkLWE4MGUtNDVkOC05OWFjLWM4M2VkN2ZmOTVhMCJ9&pageName=ReportSection)
 
 ## Notebook
-🔗 Google Colab / Drive:
-[[(PASTE NOTEBOOK LINK HERE)](https://drive.google.com/drive/folders/1dtNLx4ZRRdZIVtchT9OuoRcE3m36vUcZ?usp=sharing)](https://drive.google.com/drive/folders/1dtNLx4ZRRdZIVtchT9OuoRcE3m36vUcZ?usp=sharing)
+
+🔗 [Google Colab / Notebook](https://drive.google.com/drive/folders/1dtNLx4ZRRdZIVtchT9OuoRcE3m36vUcZ?usp=sharing)
