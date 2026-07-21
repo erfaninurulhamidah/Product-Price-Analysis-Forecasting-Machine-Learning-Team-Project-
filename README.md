@@ -1,7 +1,9 @@
 # Product Price Analysis & Forecasting
 
+**Team Project | Team: AI Vanguard**
+
 ## Project Overview
-This project was completed as a team project to analyze historical supermarket product prices and forecast future prices using machine learning models.
+This project was developed collaboratively by **AI Vanguard** to analyze historical supermarket product prices and forecast future prices using machine learning models. My role focused on data preprocessing, feature engineering, machine learning model development, model evaluation, and presentation preparation.
 
 ## Dataset
 Historical supermarket product pricing dataset.
@@ -21,16 +23,11 @@ Historical supermarket product pricing dataset.
 
 ## My Contributions
 - Data preprocessing
-- Exploratory Data Analysis (EDA)
-- Feature Engineering
-- Model evaluation
-- Performance comparison
+- Feature engineering
+- Machine learning model development
+- Model evaluation and performance comparison
+- Presentation preparation
 
-## Presentation
 ## Dashboard
 
 🔗 [Power BI Dashboard](https://app.powerbi.com/view?r=eyJrIjoiY2ZiMWZjZDgtZTFlOC00ODYyLWEyZDAtNzM3YzE0MjdjYTQyIiwidCI6ImRmODY3OWNkLWE4MGUtNDVkOC05OWFjLWM4M2VkN2ZmOTVhMCJ9&pageName=ReportSection)
-
-## Notebook
-
-🔗 [Google Colab / Notebook](https://drive.google.com/drive/folders/1dtNLx4ZRRdZIVtchT9OuoRcE3m36vUcZ?usp=sharing)
